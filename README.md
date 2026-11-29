@@ -1,36 +1,38 @@
-## Hi there, I'm Rick Dias! 👾
+<div align="center">
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/403003a4-4d73-4fc9-a37c-f28fbbae22eb" alt="Rickelme's Banner" />
-</p>
+<img width="1456" height="638" alt="apollo-3d" src="https://github.com/user-attachments/assets/e722a658-3bc6-4c9e-b65d-e82c48003aa7" />
 
-I'm Computer Engineering student passionate about software development and high-level engineering. I enjoy solving Competitive Programming problems and exploring the fundamentals of computing. Curious? [Check more about](https://me.rickelmedias.dev/en).
+# Rick Dias
 
-### What I'm currently working on
+Computer Engineer · Software Developer · Brazil
 
-- **[Route 102](https://github.com/RickelmeDias/Route-102):** A collection of computer science and engineering materials that I am currently studying.
-- **[CPLab](https://github.com/RickelmeDias/CPLab):** The Competitive Programming Lab is a study group I founded at my university to foster knowledge exchange, problem-solving, and collaboration.
-- **Low-Level & Retro:** Tinkering with C, exploring reverse engineering, and experimenting with retro game mechanics.
+[Website](https://me.rickelmedias.dev/en) ·
+[LinkedIn](https://www.linkedin.com/in/rickelmedias/)
 
-### What I'm currently learning 
+</div>
 
-- Advanced Data Structures and Algorithms (DSA)
-- Low-level systems, C/C++, Java, and Rust
+I build software and explore computing from the ground up —
+from algorithms and low-level systems
+to autonomous machines and engineering prototypes.
+
+### Selected projects
+
+- **[Autonomous UAV](https://github.com/rickelmedias/Quadcopter-AeroRoute)** — Autonomous navigation and route optimization for urban logistics.
+- **[CPLab](https://github.com/RickelmeDias/CPLab)** — A competitive programming community I founded at university.
+
+### Interests
+
+- Data Structures and Algorithms
+- Low-level systems
+- C, C++, Java, Rust, and Python
+- Robotics and autonomous systems
+- Reverse engineering
 - Game development and rendering
 
-### Tech Stack
+### Tech
 
-<p align="left">
-  <a href="https://docs.oracle.com/en/java/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" /></a>
-  <a href="https://doc.rust-lang.org/book/"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" /></a>
-  <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /></a>
-  <a href="https://en.cppreference.com/w/cpp"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /></a>
-  <a href="https://www.typescriptlang.org/docs/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="https://docs.python.org/3/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
-</p>
+`C` `C++` `Java` `Rust` `Python` `TypeScript`
 
-### Let's connect!
+---
 
-Feel free to explore my repositories and don't hesitate to reach out if you have any questions, suggestions, or just want to talk about retro games and code!
-    
-<a href="https://www.linkedin.com/in/rickelmedias/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+> Always curious about what happens under the hood.
