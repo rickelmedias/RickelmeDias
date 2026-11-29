@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1456" height="638" alt="apollo-3d" src="https://github.com/user-attachments/assets/e722a658-3bc6-4c9e-b65d-e82c48003aa7" />
+<img width="1456" height="638" alt="apollo-3d (1)" src="https://github.com/user-attachments/assets/c0da0c65-45d4-4c72-bbd8-113cb677ca22" />
 
 # Rick Dias
 
