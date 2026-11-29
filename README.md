@@ -6,7 +6,7 @@
 
 Computer Engineer · Software Developer · Brazil
 
-[Website](https://me.rickelmedias.dev/en) ·
+[Website](https://www.koropress.com/) ·
 [LinkedIn](https://www.linkedin.com/in/rickelmedias/)
 
 </div>
